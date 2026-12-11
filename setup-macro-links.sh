@@ -21,4 +21,11 @@ create_symlink() {
     done
 }
 
+give_exec_permission() {
+    echo "Giving execution permission to the scripts"
+
+    sudo chmod +x "$MACRO_DIR/*"
+}
+
 create_symlink
+give_exec_permission
